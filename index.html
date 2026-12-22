@@ -1,0 +1,711 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script src="assets/boot.js?v=20261217d"></script>
+  <meta name="theme-color" content="#0b3d2b" />
+  <meta name="description" content="AKIJ Resource ESG & Sustainability - Sample A. A Cargill-inspired editorial design for internal comparison." />
+  <title>AKIJ Resource | ESG & Sustainability - Sample A</title>
+  <link rel="icon" type="image/png" href="assets/img/akij-logo.png" />
+  <link rel="stylesheet" href="assets/fonts/fonts.css?v=20261217d" />
+  <link rel="stylesheet" href="assets/sdg-wheel.css?v=20261217d" />
+  <link rel="stylesheet" href="assets/reports.css?v=20261217d" />
+  <link rel="stylesheet" href="styles.css?v=20261217d" />
+  <link rel="stylesheet" href="assets/motion.css?v=20261217d" />
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#/home" aria-label="AKIJ Resource ESG and Sustainability home">
+        <img src="assets/img/akij-logo.png" alt="AKIJ Resource - towards limitless" class="brand-logo" />
+        <span class="brand-divider" aria-hidden="true"></span>
+        <span class="brand-text">
+          <strong>ESG &amp; Sustainability</strong>
+          <small>AKIJ Resource</small>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary">
+        <a href="#/about" data-route="about">About</a>
+        <a href="#/sustainability" data-route="sustainability">Sustainability</a>
+        <a href="#/impact" data-route="impact">Impact</a>
+        <a href="#/reports" data-route="reports">Reports &amp; Data</a>
+        <a href="#/newsroom" data-route="newsroom">Newsroom</a>
+        <a href="#/contact" data-route="contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="header-ext" href="https://akijresource.com" target="_blank" rel="noreferrer">akijresource.com ?</a>
+        <div class="menu-wrap">
+          <button class="menu-toggle" id="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">Menu</button>
+        </div>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile" hidden>
+      <a href="#/about" data-route="about">About</a>
+      <a href="#/sustainability" data-route="sustainability">Sustainability</a>
+      <a href="#/impact" data-route="impact">Impact</a>
+      <a href="#/reports" data-route="reports">Reports &amp; Data</a>
+      <a href="#/newsroom" data-route="newsroom">Newsroom</a>
+      <a href="#/contact" data-route="contact">Contact</a>
+      <a href="https://akijresource.com" target="_blank" rel="noreferrer">akijresource.com ?</a>
+    </nav>
+  </header>
+
+  <main id="app">
+    <!-- ============================================================ HOME -->
+    <section class="page" data-page="home">
+      <div class="hero-slider" id="hero-slider" aria-roledescription="carousel" aria-label="Akij Resource ESG highlights">
+        <div class="slide is-active" data-slide="0">
+          <img src="assets/img/headquarters.webp" alt="Akij Resource headquarters building beneath the words 'towards limitless'" />
+          <div class="slide-shade"></div>
+          <div class="container slide-content">
+            <p class="kicker light">AKIJ Resource · towards limitless</p>
+            <h1>Progress<br />with purpose.</h1>
+            <p class="slide-sub">One of Bangladesh's diversified industrial groups - growing across cement, steel, agro feed, shipping, logistics and IT - with sustainability built into how we make, move and share value.</p>
+            <div class="slide-cta">
+              <a href="#/sustainability" data-route="sustainability" class="pill-btn light">Explore our sustainability approach</a>
+              <a href="#/about" data-route="about" class="text-link light">Who we are <span aria-hidden="true">→</span></a>
+            </div>
+          </div>
+        </div>
+        <div class="slide" data-slide="1" aria-hidden="true">
+          <img src="assets/img/agro-fields.webp" alt="Farmers carrying fishing nets through a green paddy field" />
+          <div class="slide-shade"></div>
+          <div class="container slide-content">
+            <p class="kicker light">People · Communities</p>
+            <h1>Rooted in<br />people.</h1>
+            <p class="slide-sub">Around 7,000 colleagues across 16 manufacturing units and 44 provisional SBUs - from plant floor to village, our progress is shared.</p>
+            <div class="slide-cta">
+              <a href="#/sustainability" data-route="sustainability" data-anchor="people" class="pill-btn light">See how we work with people</a>
+              <a href="#/impact" data-route="impact" class="text-link light">Our impact <span aria-hidden="true">→</span></a>
+            </div>
+          </div>
+        </div>
+        <div class="slide" data-slide="2" aria-hidden="true">
+          <img src="assets/img/nature-patchwork.webp" alt="Aerial view of green paddy fields around a village and pond" />
+          <div class="slide-shade"></div>
+          <div class="container slide-content">
+            <p class="kicker light">Planet · Environment</p>
+            <h1>A living system,<br />not one metric.</h1>
+            <p class="slide-sub">Climate, water, land and biodiversity connect every Akij business to the communities around it. We are building the evidence to report them honestly.</p>
+            <div class="slide-cta">
+              <a href="#/sustainability" data-route="sustainability" data-anchor="planet" class="pill-btn light">Explore Planet</a>
+              <a href="#/reports" data-route="reports" class="text-link light">Reports &amp; data <span aria-hidden="true">→</span></a>
+            </div>
+          </div>
+        </div>
+        <div class="hero-controls container">
+          <div class="hero-dots" role="tablist" aria-label="Choose a slide">
+            <button type="button" class="hero-dot is-active" data-goto="0" aria-label="Slide 1: Progress with purpose" aria-selected="true"></button>
+            <button type="button" class="hero-dot" data-goto="1" aria-label="Slide 2: Rooted in people" aria-selected="false"></button>
+            <button type="button" class="hero-dot" data-goto="2" aria-label="Slide 3: A living system" aria-selected="false"></button>
+          </div>
+          <div class="hero-arrows">
+            <button type="button" id="hero-prev" aria-label="Previous slide">←</button>
+            <span id="hero-count">01 / 03</span>
+            <button type="button" id="hero-next" aria-label="Next slide">→</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="stat-strip">
+        <div class="container stat-grid">
+          <div><strong>16</strong><span>Manufacturing units</span></div>
+          <div><strong>7,000</strong><span>Employees</span></div>
+          <div><strong>44</strong><span>Provisional SBUs, one framework</span></div>
+          <div><strong>8</strong><span>Evidenced certifications &amp; awards</span></div>
+        </div>
+      </div>
+
+      <section class="section">
+        <div class="container intro-grid reveal">
+          <div>
+            <p class="kicker">Our purpose</p>
+            <h2 class="h2">One group. Many businesses.<br />One standard of proof.</h2>
+          </div>
+          <div class="intro-copy">
+            <p class="lead">AKIJ Resource exists to ensure the best quality products and services through continuous improvement that benefits society and environment.</p>
+            <p>Our ESG &amp; Sustainability approach brings every Strategic Business Unit onto one framework - Planet, People and Profit - with clear evidence behind every commitment. Where that evidence is not yet ready, we say so openly.</p>
+            <a href="#/about" data-route="about" class="text-link">Explore our approach <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section pt0">
+        <div class="container">
+          <div class="pillars">
+            <article class="pillar reveal">
+              <img src="assets/img/cement-plant.webp" alt="Cement plant with preheater tower and stack" />
+              <div class="pillar-shade"></div>
+              <div class="pillar-body">
+                <p class="kicker light">Environment</p>
+                <h3>Planet</h3>
+                <p>Climate, energy, water, waste and the ecosystems our operations touch.</p>
+                <a href="#/sustainability" data-route="sustainability" data-anchor="planet" class="text-link light">Discover Planet <span aria-hidden="true">→</span></a>
+              </div>
+            </article>
+            <article class="pillar reveal">
+              <img src="assets/img/akij-team.webp" alt="Akij team in safety helmets and hi-vis vests outside a plant" />
+              <div class="pillar-shade"></div>
+              <div class="pillar-body">
+                <p class="kicker light">Social</p>
+                <h3>People</h3>
+                <p>Safety, skills, rights and community wellbeing - from plant floor to village.</p>
+                <a href="#/sustainability" data-route="sustainability" data-anchor="people" class="text-link light">Discover People <span aria-hidden="true">→</span></a>
+              </div>
+            </article>
+            <article class="pillar reveal">
+              <img src="assets/img/bridge-aerial.webp" alt="Aerial view of a red steel rail bridge and road bridge over a wide river" />
+              <div class="pillar-shade"></div>
+              <div class="pillar-body">
+                <p class="kicker light">Governance</p>
+                <h3>Profit</h3>
+                <p>Durable value earned with integrity: ethics, compliance and resilience.</p>
+                <a href="#/sustainability" data-route="sustainability" data-anchor="profit" class="text-link light">Discover Profit <span aria-hidden="true">→</span></a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section sage-band">
+        <div class="container feature-split reveal">
+          <div class="feature-media">
+            <img src="assets/img/agro-wetland.webp" alt="Wooden boats on a flooded green wetland among paddy fields" />
+            <span class="media-caption">Visual reference: rural wetland and paddy fields, Bangladesh</span>
+          </div>
+          <div class="feature-copy">
+            <p class="kicker">Our impact</p>
+            <h2 class="h2">Progress you can<br />trace back to evidence.</h2>
+            <p>No invented numbers. No borrowed achievements. Each figure we publish will carry its source, period, boundary and methodology - and until then, the space stays honestly marked as baseline in preparation.</p>
+            <p>Our first group ESG report is in preparation, aligned with GRI and IFRS S2 (incorporating TCFD) direction. In the meantime, our reporting hub shows where every workstream stands.</p>
+            <div class="btn-row">
+              <a href="#/impact" data-route="impact" class="pill-btn primary">Our impact</a>
+              <a href="#/reports" data-route="reports" class="pill-btn outline">Reports &amp; data</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="kicker">Where we focus</p>
+            <h2 class="h2">Four areas. One standard.</h2>
+          </div>
+          <div class="focus-grid">
+            <article class="focus-item reveal">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M5.5 8.5 12 3l6.5 5.5M4 15h16M6 21h12"/></svg>
+              <h3>Climate &amp; energy</h3>
+              <p>Building a group GHG inventory across cement, steel, shipping and logistics - the foundation for credible targets.</p>
+            </article>
+            <article class="focus-item reveal">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.3-5.6M4 4v5h5M9 12l2 2 4-4"/></svg>
+              <h3>Circular materials</h3>
+              <p>Slag, fly ash, recycling and waste-to-value opportunities across cement, ready-mix, steel and packaging.</p>
+            </article>
+            <article class="focus-item reveal">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-3.6 7-10V5l-7-2-7 2v6c0 6.4 7 10 7 10Z"/><path d="m9 12 2 2 4-4"/></svg>
+              <h3>People &amp; safety</h3>
+              <p>Health, safety and dignity for employees, contractors and communities, with grievance channels open to all.</p>
+            </article>
+            <article class="focus-item reveal">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16M6 20V9l6-4 6 4v11M10 20v-5h4v5"/></svg>
+              <h3>Trust &amp; transparency</h3>
+              <p>Ethics, compliance, responsible supply chains and disclosure aligned with GRI and IFRS S2 direction.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section pt0">
+        <div class="container">
+          <div class="section-head row reveal">
+            <div>
+              <p class="kicker">Our businesses</p>
+              <h2 class="h2">One company,<br />a world of expertise.</h2>
+            </div>
+          </div>
+          <div class="biz-grid home-biz">
+            <article class="biz-card reveal">
+              <div class="biz-media"><img src="assets/img/akij-barge.webp" alt="Akij Logistics barge beside the cement plant jetty" /></div>
+              <div class="biz-body"><span class="tag">Cement</span><h3>Akij Cement</h3><p>Cement manufacturing with sustainability practices including slag use; KPI disclosure in preparation.</p></div>
+            </article>
+            <article class="biz-card reveal">
+              <div class="biz-media"><img src="assets/img/bridge-river.webp" alt="Red steel truss bridge on brick piers beside a green steel bridge" /></div>
+              <div class="biz-body"><span class="tag">Steel &amp; Infrastructure</span><h3>Akij Ispat</h3><p>Steel manufacturing for the nation's building and infrastructure needs.</p></div>
+            </article>
+            <article class="biz-card reveal">
+              <div class="biz-media"><img src="assets/img/readymix-plant.webp" alt="Ready-mix batch plant with yellow and green silos" /></div>
+              <div class="biz-body"><span class="tag">Building materials</span><h3>Akij Ready-Mix</h3><p>Ready-mix concrete with IMS ISO certificates handed over in November 2026.</p></div>
+            </article>
+            <article class="biz-card reveal">
+              <div class="biz-media"><img src="assets/img/agro-fields.webp" alt="Farmers carrying fishing nets through a green paddy field" /></div>
+              <div class="biz-body"><span class="tag">Agro &amp; Food</span><h3>Akij Agro Feed</h3><p>Animal feed certified to ISO 22000:2018, GMP and HACCP by Intertek.</p></div>
+            </article>
+            <article class="biz-card reveal">
+              <div class="biz-media"><img src="assets/img/shipping-barges.webp" alt="Fleet of blue cargo barges on a river" /></div>
+              <div class="biz-body"><span class="tag">Shipping</span><h3>Akij Shipping Line</h3><p>Marine logistics with an IFC-supported fleet-renewal and decarbonisation roadmap in progress.</p></div>
+            </article>
+            <article class="biz-card reveal">
+              <div class="biz-media"><img src="assets/img/nature-city.webp" alt="Dense city skyline with apartment buildings" /></div>
+              <div class="biz-body"><span class="tag">Technology</span><h3>iBOS Limited</h3><p>Software and IT services, ISO 27001:2022 certified by Bureau Veritas-UKAS.</p></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="quote-band">
+        <div class="container reveal">
+          <p class="kicker light">Our mission</p>
+          <blockquote>"Ensure the best quality products and services through continuous improvement that benefits society and environment."</blockquote>
+          <p class="quote-by">Akij Resources Ltd. · Corporate Profile, April 2025</p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-head row reveal">
+            <div>
+              <p class="kicker">Newsroom</p>
+              <h2 class="h2">Recognition and updates.</h2>
+            </div>
+            <a href="#/newsroom" data-route="newsroom" class="pill-btn outline">All news</a>
+          </div>
+          <div class="news-grid" id="home-news"></div>
+        </div>
+      </section>
+
+      <section class="section sage-band" aria-labelledby="home-community-title">
+        <div class="container feature-split reveal">
+          <div class="feature-media">
+            <img src="assets/img/csr-autism-school.webp" alt="Children, teachers and volunteers at an autism school supported by Sheikh Fariq Uddin Welfare Trust" loading="lazy" />
+            <span class="media-caption">Sheikh Fariq Uddin Welfare Trust ? 2025 activities</span>
+          </div>
+          <div class="feature-copy">
+            <p class="kicker">Community &amp; CSR</p>
+            <h2 class="h2" id="home-community-title">Sheikh Fariq Uddin<br />Welfare Trust</h2>
+            <p>In 2025 the Trust supported 3,700+ patients through 8 government hospitals, fed 3,500+ people every month at 4 Dhaka locations, backed 1,200 students and reached 4,981 people with winter clothing.</p>
+            <p>Its work also includes monthly medicine for 119 elderly residents, food distribution to 10 autism schools and 25 ongoing welfare initiatives. In 2025 the Ministry of Social Welfare honoured the Trust as the Highest Donor Organization.</p>
+            <div class="btn-row">
+              <a href="#/sustainability" data-route="sustainability" data-anchor="community" class="pill-btn primary">Explore community work</a>
+              <a href="#/reports" data-route="reports" class="pill-btn outline">SFUWT Activities 2025</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta-band">
+        <div class="container cta-inner reveal">
+          <div>
+            <p class="kicker light">Questions, concerns, or something to report?</p>
+            <h2>Talk to us - or raise a concern safely.</h2>
+          </div>
+          <a href="#/contact" data-route="contact" class="pill-btn light">Contact &amp; grievance</a>
+        </div>
+      </section>
+    </section>
+
+    <!-- ============================================================ ABOUT -->
+    <section class="page" data-page="about" hidden>
+      <div class="page-hero">
+        <img src="assets/img/headquarters.webp" alt="AKIJ Resource head office tower against a blue sky" />
+        <div class="slide-shade"></div>
+        <div class="container page-hero-body">
+          <p class="kicker light">About Us</p>
+          <h1>How we intend<br />to be judged.</h1>
+          <p>A named Triple P framework, materiality-led priorities, and reporting discipline that separates evidence from ambition.</p>
+        </div>
+      </div>
+      <section class="section">
+        <div class="container">
+          <div class="value-cards">
+            <article class="value-card forest reveal"><p class="kicker light">Our mission</p><p class="value-quote">"Ensure the best quality products and services through continuous improvement that benefits society and environment."</p></article>
+            <article class="value-card mint reveal"><p class="kicker">Our vision</p><p class="value-quote dark">"To be the benchmark of customer's choice."</p><p class="small-meta">AKIJ Resource - towards limitless</p></article>
+          </div>
+          <div class="value-card border reveal mt20">
+            <h3>Our values</h3>
+            <p>Customer Centric · Positivity · Ownership · Service Orientation · Teamwork</p>
+          </div>
+          <div class="three-col mt56">
+            <article class="plain-card reveal"><p class="kicker">Governance</p><h3>Clear ownership</h3><p>Board and committee oversight, ethics and anti-corruption, data privacy and cybersecurity, and a grievance route that is open to employees, suppliers and communities.</p></article>
+            <article class="plain-card reveal"><p class="kicker">Reporting discipline</p><h3>Evidence before publication</h3><p>No figure publishes without a source document, period, boundary and owner. Corrections are logged, and proposed content is labelled as proposed.</p></article>
+            <article class="plain-card reveal"><p class="kicker">Anti-greenwashing</p><h3>Specific, dated, bounded</h3><p>Evidenced items and targets are always separated. Awards are recognition, not performance claims. Nothing is claimed group-wide from one SBU's certificate.</p></article>
+          </div>
+        </div>
+      </section>
+      <section class="section sage-band">
+        <div class="container split-clean reveal">
+          <img src="assets/img/steel-mill.webp" alt="Inside an AKIJ steel plant with machinery and walkways" />
+          <div>
+            <p class="kicker">The group</p>
+            <h2 class="h2">Built in Bangladesh.<br />Growing with purpose.</h2>
+            <p>Akij Resource operates across cement, steel, food commodities, agro feed, IT, logistics, shipping and travel &amp; tourism. The corporate profile (April 2025) names 21 business units and states 16 manufacturing units and around 7,000 employees; our internal SBU master list holds 44 provisional units.</p>
+            <p>The canonical public SBU list is to be confirmed. Until then, every unit is shown with the same profile template and the same standard of disclosure.</p>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- ============================================================ SUSTAINABILITY -->
+    <section class="page" data-page="sustainability" hidden>
+      <div class="page-hero">
+        <img src="assets/img/nature-forest.webp" alt="Aerial view of forested hills and a terraced crop field" />
+        <div class="slide-shade"></div>
+        <div class="container page-hero-body">
+          <p class="kicker light">Sustainability</p>
+          <h1>Planet, People, Profit<br />in balance.</h1>
+          <p>Triple P for the story. Environment, Social and Governance for the accountability.</p>
+        </div>
+      </div>
+
+      <section class="section" id="planet">
+        <div class="container split-clean reveal">
+          <img src="assets/img/cement-plant.webp" alt="Cement plant with preheater tower and stack" />
+          <div>
+            <p class="kicker">Planet · Environment</p>
+            <h2 class="h2">A footprint we are<br />learning to measure.</h2>
+            <p>Climate and energy, air emissions and dust, water use and effluent, waste and circularity, marine environment, and land and biodiversity. Each topic page will carry policy, management approach, a KPI with source, period and boundary, and SBU-level detail once data is assured.</p>
+            <div class="chip-row"><span class="chip">Climate &amp; energy</span><span class="chip">Water</span><span class="chip">Waste &amp; circularity</span><span class="chip">Air &amp; dust</span><span class="chip">Biodiversity</span><span class="chip">Marine</span></div>
+            <p class="note">Evidenced action in progress: Akij Shipping's IFC-supported fleet-renewal and decarbonisation roadmap. This is not yet a claim of compliance.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section sage-band" id="people">
+        <div class="container split-clean reverse reveal">
+          <div>
+            <p class="kicker">People · Social</p>
+            <h2 class="h2">Safety, dignity and<br />shared progress.</h2>
+            <p>Occupational health and safety, labour and human rights (including the supply chain), food and feed safety, customer affordability and access, diversity and talent, and community development outcomes.</p>
+            <div class="chip-row"><span class="chip">Health &amp; safety</span><span class="chip">Human rights</span><span class="chip">Food/feed safety</span><span class="chip">Diversity &amp; talent</span><span class="chip">Community &amp; CSR</span></div>
+            <p class="note">Community investment is led by the Sheikh Fariq Uddin Welfare Trust - healthcare, food distribution, education, winter clothing, emergency relief and elderly care. In 2025 the Trust reached 3,700+ patients, fed 3,500+ people monthly and supported 1,200 students.</p>
+            <a href="#/sustainability" data-route="sustainability" data-anchor="community" class="text-link">See the 2025 community impact <span aria-hidden="true">?</span></a>
+          </div>
+          <img src="assets/img/akij-team.webp" alt="Akij team in safety helmets and hi-vis vests outside a plant" />
+        </div>
+      </section>
+
+      <section class="section" id="profit">
+        <div class="container split-clean reveal">
+          <img src="assets/img/bridge-aerial.webp" alt="Aerial view of a red steel rail bridge and road bridge over a wide river" />
+          <div>
+            <p class="kicker">Profit · Governance</p>
+            <h2 class="h2">Durable value,<br />earned with integrity.</h2>
+            <p>Board oversight of ESG, ethics and anti-corruption, compliance management, data privacy and cybersecurity (ISMS), grievance and whistleblowing channels, and transparent reporting aligned to GRI and IFRS S1/S2.</p>
+            <div class="chip-row"><span class="chip">Board oversight</span><span class="chip">Ethics</span><span class="chip">Compliance</span><span class="chip">Cybersecurity</span><span class="chip">Grievance</span><span class="chip">Transparency</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section sage-band" id="frameworks">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="kicker">Materiality &amp; frameworks</p>
+            <h2 class="h2">Aligned honestly,<br />labelled clearly.</h2>
+            <p class="lead narrow">Sixteen proposed material topics set the common minimum agenda for every SBU, drawn from GRI, IFRS S1/S2, sector standards and peer practice. They are a proposed starting point, not an assured assessment.</p>
+          </div>
+          <div class="framework-grid">
+            <article class="plain-card reveal"><span class="tag amber">In preparation</span><h3>Climate - IFRS S2</h3><p>Governance, strategy, risk management and metrics &amp; targets. A group GHG inventory is the foundation. No target is published before the baseline is verified.</p></article>
+            <article class="plain-card reveal"><span class="tag amber">No score claimed</span><h3>CDP</h3><p>No CDP score is claimed. This page will carry the questionnaire status and, once submitted, the published score with its year.</p></article>
+            <article class="plain-card reveal"><span class="tag">Alignment in progress</span><h3>GRI</h3><p>Reporting is being aligned to the GRI Standards. The first report will state clearly whether it is prepared "in accordance with" or "with reference to" GRI.</p></article>
+            <article class="plain-card reveal"><span class="tag amber">Proposed</span><h3>SDG alignment</h3><p>Five to seven priority SDGs will be selected after materiality validation, each with target-level linkage, a KPI and an SBU owner. We do not claim all 17 goals.</p><a class="text-link card-link" href="#/sustainability" data-route="sustainability" data-anchor="sdg">Open the SDG wheel <span aria-hidden="true">&rarr;</span></a></article>
+          </div>
+          <div class="topics-wrap reveal mt56">
+            <h3 class="subhead">16 proposed material topics</h3>
+            <div class="topic-grid" id="material-topics"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section sdg-section" id="sdg">
+        <div class="container sdg-grid">
+          <div class="sdg-copy reveal">
+            <p class="kicker">SDG framework</p>
+            <h2 class="h2">Seventeen global goals.<br />One shared compass.</h2>
+            <p class="lead">The UN Sustainable Development Goals name the challenges no single company can solve alone. We use the wheel to frame that conversation, with every goal open to explore.</p>
+            <ul class="sdg-facts">
+              <li><strong>Reference, not a claim</strong>All 17 goals are shown for context. Akij Resource has not published a validated SDG mapping.</li>
+              <li><strong>Priority set in preparation</strong>Five to seven priority goals will be selected after materiality validation, each with target-level linkage, a KPI, a baseline and an SBU owner.</li>
+              <li><strong>Recognition is not performance</strong>The SDG Brand Champion Award 2025 (Industry, Innovation and Infrastructure) sits under certifications and is not used as mapping proof.</li>
+            </ul>
+          </div>
+          <div class="sdg-wheel-block reveal">
+            <div class="sdg-wheel" data-sdg-wheel></div>
+            <p class="sdg-caption">Hover, tap or use arrow keys to explore a goal. Press Enter to pin it.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="certifications">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="kicker">Certifications &amp; recognition</p>
+            <h2 class="h2">What is evidenced -<br />and what is only a target.</h2>
+          </div>
+          <div class="two-col-lists">
+            <div>
+              <h3 class="subhead">Evidenced</h3>
+              <ul class="cert-list" id="cert-evidenced"></ul>
+            </div>
+            <div>
+              <h3 class="subhead muted">Targets &amp; recommended frameworks</h3>
+              <ul class="cert-list muted" id="cert-targets"></ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="community">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="kicker">Community &amp; CSR</p>
+            <h2 class="h2">Sheikh Fariq Uddin<br />Welfare Trust</h2>
+            <p class="lead narrow">Community investment is led by the Sheikh Fariq Uddin Welfare Trust - healthcare support, financial aid, food distribution, education, emergency relief, special needs support and elderly care.</p>
+          </div>
+          <div class="community-stats reveal">
+            <div><strong>3,700+</strong><span>patients supported through 8 government hospitals</span></div>
+            <div><strong>3,500+</strong><span>people fed every month at 4 Dhaka locations</span></div>
+            <div><strong>1,200</strong><span>students supported across education programmes</span></div>
+            <div><strong>4,981</strong><span>people reached with winter clothing</span></div>
+          </div>
+          <div class="community-cards">
+            <article class="community-card reveal">
+              <img src="assets/img/csr-autism-students.webp" alt="Students in red uniforms at an autism school supported by SFUWT" loading="lazy" />
+              <div><h3>Education &amp; special needs</h3><p>1,200 students supported: 48 engineering and medical students, around 1,000 students across 8 madrashas, Hope Autism School (12 students) and Mojar School (250 students). Regular food support goes to 10 autism schools.</p></div>
+            </article>
+            <article class="community-card reveal">
+              <img src="assets/img/csr-food-line.webp" alt="Food distribution line for street children and poor people supported by SFUWT" loading="lazy" />
+              <div><h3>Food distribution</h3><p>3,500+ street children and poor people are fed every month at Shahbagh, Airport Railway Station, Kamalapur Railway Station and Tejgaon Railway Station. In 2025, 3,881 people also received food support including Mojar School students.</p></div>
+            </article>
+            <article class="community-card reveal">
+              <img src="assets/img/csr-elderly.webp" alt="SFUWT volunteers caring for elderly residents at an old age home" loading="lazy" />
+              <div><h3>Healthcare &amp; elderly care</h3><p>3,700+ patients supported through the Patient Welfare Associations of 8 government hospitals, plus direct financial aid to poor labourers and their families. Monthly medicine support reaches 119 residents of Apon Bhubon and Apon Nibash.</p></div>
+            </article>
+            <article class="community-card reveal">
+              <img src="assets/img/csr-uniforms.webp" alt="Students in red uniforms with new school bags at an autism school" loading="lazy" />
+              <div><h3>Winter &amp; emergency relief</h3><p>Winter clothing reached 4,981 people including 981 students from 9 autism schools in 9 districts. Flood relief reached 10,000 beneficiaries with food, water and shelter; 25 ongoing initiatives focus on sustainable welfare and disaster relief.</p></div>
+            </article>
+            <article class="community-card reveal">
+              <img src="assets/img/csr-ration-bags.webp" alt="Ration packs being distributed to women at a community programme by SFUWT" loading="lazy" />
+              <div><h3>Food packs &amp; daily essentials</h3><p>SFUWT teams distribute nutritious food packs and daily essentials to vulnerable families and children with special needs, alongside coordinated logistics and local partnerships.</p></div>
+            </article>
+            <article class="community-card reveal">
+              <img src="assets/img/sfuwt-nitor-certificate.webp" alt="Certificate of Appreciation presented to Sheikh Fariq Uddin Welfare Trust - Akij Resource by NITOR" loading="lazy" />
+              <div><h3>Recognition</h3><p>The Ministry of Social Welfare honoured Akij Resource - Sheikh Fariq Uddin Welfare Trust in 2025 as the <strong>Highest Donor Organization</strong>. NITOR also presented a Certificate of Appreciation for support to hospital social services.</p><p><a class="text-link" href="assets/docs/SFUWT-Activities-2025.pdf" target="_blank" rel="noreferrer">Read SFUWT Activities 2025 (PDF, 3.9 MB) <span aria-hidden="true">?</span></a></p></div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- ============================================================ IMPACT -->
+    <section class="page" data-page="impact" hidden>
+      <div class="page-hero">
+        <img src="assets/img/agro-wetland.webp" alt="Wooden boats on a flooded wetland among green paddy fields" />
+        <div class="slide-shade"></div>
+        <div class="container page-hero-body">
+          <p class="kicker light">Our Impact</p>
+          <h1>Honest by design.</h1>
+          <p>What we can evidence today, what is in progress, and what is still being measured.</p>
+        </div>
+      </div>
+      <section class="section">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="kicker">Evidence highlights</p>
+            <h2 class="h2">Proof points, business by business.</h2>
+            <p class="lead narrow">Only evidenced achievements, each with its exact scope. A certificate held by one SBU is never presented as group-wide.</p>
+          </div>
+          <div class="highlight-grid" id="impact-highlights"></div>
+        </div>
+      </section>
+      <section class="section sage-band">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="kicker">Scorecard</p>
+            <h2 class="h2">Baseline in preparation.</h2>
+            <p class="lead narrow">These are the KPIs the framework will report. No invented figures: each value is published only with an approved source, period and boundary.</p>
+          </div>
+          <div class="kpi-grid" id="impact-kpis"></div>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container split-clean reveal">
+          <img src="assets/img/shipping-barges.webp" alt="Fleet of blue cargo barges on a river" />
+          <div>
+            <p class="kicker">In progress · Shipping</p>
+            <h2 class="h2">Charting a cleaner<br />course on the water.</h2>
+            <p>Akij Shipping's environmental and social gap analysis and decarbonisation roadmap toward IFC Performance Standards are in progress. We present this as work under way, not as compliance achieved.</p>
+            <div class="btn-row"><a href="#/reports" data-route="reports" class="pill-btn primary">Reports &amp; data</a><a href="#/newsroom" data-route="newsroom" class="pill-btn outline">Newsroom</a></div>
+          </div>
+        </div>
+      </section>
+    </section>
+
+
+    <!-- ============================================================ REPORTS -->
+    <section class="page" data-page="reports" hidden>
+      <div class="page-hero">
+        <img src="assets/img/shipping-port.webp" alt="Container port with gantry cranes and a tugboat" />
+        <div class="slide-shade"></div>
+        <div class="container page-hero-body">
+          <p class="kicker light">Reports &amp; Data</p>
+          <h1>Documents and data,<br />with provenance.</h1>
+          <p>Every download states what it is, whose it is, and whether it is approved for publication.</p>
+        </div>
+      </div>
+      <section class="section">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="kicker">Document library</p>
+            <h2 class="h2">Reports, ready to<br />download.</h2>
+            <p class="lead narrow">Downloadable PDFs with a clear source, scope and status. Documents that are not yet ready are listed separately for transparency.</p>
+          </div>
+          <div class="report-library" id="reports-list"></div>
+          <div class="btn-row mt40">
+            <a href="#/contact" data-route="contact" class="pill-btn outline">Talk to the ESG team</a>
+          </div>
+        </div>
+      </section>
+      <section class="section sage-band">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="kicker">Data centre</p>
+            <h2 class="h2">KPI scorecard.</h2>
+            <p class="lead narrow">These KPI definitions are ready for governed data. No values are populated until approved by the ESG team and the named reviewer.</p>
+          </div>
+          <div class="kpi-grid" id="reports-kpis"></div>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="kicker">Policy library</p>
+            <h2 class="h2">Standards &amp; policies.</h2>
+          </div>
+          <div class="policy-list">
+            <div class="doc-row"><div><h3>Supplier Code of Conduct</h3><p>Group · ethical and sustainable sourcing expectations</p></div><span class="tag amber">Final version to be confirmed</span></div>
+            <div class="doc-row"><div><h3>Code of Ethics &amp; Grievance Handling Policy</h3><p>Group · governance and speak-up routes</p></div><span class="tag amber">Approval metadata to confirm</span></div>
+            <div class="doc-row"><div><h3>Human Rights Policy</h3><p>Group · to be harvested from the policy index</p></div><span class="tag amber">In preparation</span></div>
+            <div class="doc-row"><div><h3>Environment, Health &amp; Safety</h3><p>Group · to be consolidated from SBU policies</p></div><span class="tag amber">In preparation</span></div>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- ============================================================ NEWSROOM -->
+    <section class="page" data-page="newsroom" hidden>
+      <div class="page-hero">
+        <img src="assets/img/bridge-river.webp" alt="Red steel truss bridge on brick piers beside a green steel bridge" />
+        <div class="slide-shade"></div>
+        <div class="container page-hero-body">
+          <p class="kicker light">Newsroom</p>
+          <h1>Recognition<br />and updates.</h1>
+          <p>Awards are recognition, not performance claims - each item states its scope.</p>
+        </div>
+      </div>
+      <section class="section">
+        <div class="container">
+          <div class="chip-filter" id="news-filter" role="group" aria-label="Filter news by category"></div>
+          <div class="news-grid full" id="news-grid"></div>
+        </div>
+      </section>
+    </section>
+
+    <!-- ============================================================ CONTACT -->
+    <section class="page" data-page="contact" hidden>
+      <div class="page-hero">
+        <img src="assets/img/shipping-boats.webp" alt="Traditional boats on a wide river near a sandbank" />
+        <div class="slide-shade"></div>
+        <div class="container page-hero-body">
+          <p class="kicker light">Contact &amp; Grievance</p>
+          <h1>Talk to us - or<br />raise a concern safely.</h1>
+        </div>
+      </div>
+      <section class="section">
+        <div class="container contact-grid">
+          <div class="contact-info reveal">
+            <p class="kicker">Grievance &amp; whistleblowing</p>
+            <h2 class="h2">Speak up.<br />We will listen.</h2>
+            <p>Employees, suppliers and community members can raise concerns - including anonymously - through the grievance and whistleblowing channel. Retaliation is prohibited.</p>
+            <p class="note">In this prototype the form is a demonstration. Production submissions go to a restricted, separately controlled mailbox handled by named case handlers.</p>
+            <div class="contact-block">
+              <h3>ESG contact</h3>
+              <p>Corporate website: <a href="https://akijresource.com" target="_blank" rel="noreferrer">akijresource.com</a><br />A dedicated ESG mailbox will be published here once created.</p>
+            </div>
+            <div class="contact-block">
+              <h3>Media</h3>
+              <p>For verified facts, reports, awards and leadership contacts, use the Newsroom or corporate website.</p>
+            </div>
+          </div>
+          <form class="contact-form reveal" id="contact-form">
+            <h3>Send a message</h3>
+            <label for="c-name">Name (optional for grievances)</label>
+            <input id="c-name" name="name" type="text" autocomplete="name" />
+            <label for="c-contact">Email or phone (optional)</label>
+            <input id="c-contact" name="contact" type="text" autocomplete="email" />
+            <label for="c-cat">Category</label>
+            <select id="c-cat" name="category">
+              <option>General enquiry</option>
+              <option>Grievance</option>
+              <option>Whistleblowing</option>
+              <option>Supplier concern</option>
+              <option>Community concern</option>
+            </select>
+            <label for="c-msg">Message</label>
+            <textarea id="c-msg" name="message" rows="5" required></textarea>
+            <div class="hp-field" aria-hidden="true"><label for="c-website">Website</label><input id="c-website" name="website" type="text" tabindex="-1" autocomplete="off" /></div>
+            <button type="submit" class="pill-btn primary full">Submit</button>
+            <p class="form-success" id="form-success" role="status" hidden>Thank you. Your message has been saved to the ESG contact inbox.</p>
+            <p class="form-error" id="form-error" role="alert" hidden>Your message could not be sent. Please check the fields and try again.</p>
+          </form>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <span class="footer-logo"><img src="assets/img/akij-logo.png" alt="AKIJ Resource - towards limitless" /></span>
+        <p>ESG &amp; Sustainability microsite - prototype for internal review. Proposed content is labelled; no figure is published without source, period and boundary.</p>
+        <p class="small">Visual references from the internal media library (Pexels contributors) and AKIJ Resource published imagery. Logo: supplied corporate artwork.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <a href="#/home" data-route="home">Home</a>
+        <a href="#/about" data-route="about">About Us</a>
+        <a href="#/sustainability" data-route="sustainability">Sustainability</a>
+        <a href="#/impact" data-route="impact">Our Impact</a>
+      </div>
+      <div>
+        <h4>Evidence</h4>
+        <a href="#/reports" data-route="reports">Reports &amp; Data</a>
+        <a href="#/sustainability" data-route="sustainability" data-anchor="sdg">SDG framework</a>
+        <a href="#/sustainability" data-route="sustainability" data-anchor="certifications">Certifications</a>
+        <a href="#/newsroom" data-route="newsroom">Newsroom</a>
+      </div>
+      <div>
+        <h4>Connect</h4>
+        <a href="https://akijresource.com" target="_blank" rel="noreferrer">akijresource.com ↗</a>
+        <a href="#/contact" data-route="contact">Contact &amp; Grievance</a>
+        <span>Akij Resources Ltd.</span>
+        <span>Proposed address: esgandsustainability.akijresource.com (TBC)</span>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 Akij Resources Ltd.</span>
+      <span>Sample A · Cargill-inspired direction · Prototype for internal review</span>
+    </div>
+  </footer>
+
+  <script src="assets/sdg-wheel.js?v=20261217d"></script>
+  <script src="assets/reports-data.js?v=20261217d"></script>
+  <script src="assets/motion.js?v=20261217d"></script>
+  <script src="assets/contact-form.js?v=20261217d"></script>
+  <script src="app.js?v=20261217d"></script>
+</body>
+</html>

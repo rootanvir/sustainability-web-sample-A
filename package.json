@@ -1,0 +1,13 @@
+{
+  "name": "akij-esg-sample-a-cargill",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AKIJ Resource ESG & Sustainability - Sample A (Cargill-inspired editorial website)",
+  "scripts": {
+    "dev": "node server.mjs",
+    "start": "node server.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
